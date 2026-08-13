@@ -1,0 +1,6 @@
+here are video subtitle chunks containing video title, video number, start time in seconds , end time in second, the text at that:
+
+{"title":{"97":"Introduction to CSS","893":"Installing VS Code","8":"Introduction to CSS","16":"Introduction to CSS","1270":"Your First HTML Website"},"number":{"97":"14","893":"1","8":"14","16":"14","1270":"2"},"start":{"97":257.28,"893":1117.94,"8":21.76,"16":48.52,"1270":326.0},"end":{"97":259.28,"893":1120.94,"8":24.32,"16":50.16,"1270":328.48},"text":{"97":" So, what is CSS?","893":" CSS is the work of styling a page","8":" CSS stands for Cascading Style Sheets.","16":" how CSS is written.","1270":" Style.css is a style sheet."}}
+--------------------------------------------
+"what is css"
+user ask this questions related to the video chunks, you have to answer where and how much content  is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. if user ask unrelated questions, tell him that you can only answer question related to the course

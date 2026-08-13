@@ -1,0 +1,4576 @@
+{
+    "chunks": [
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " We have seen a lot of DOM manipulation in JavaScript."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 3.0,
+            "end": 9.0,
+            "text": " In today's video, I will tell you how you can insert elements in JavaScript DOM"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 9.0,
+            "end": 13.0,
+            "text": " and how you can remove elements from your DOM."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 13.0,
+            "end": 17.0,
+            "text": " This is very useful when you want to make single page applications"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 17.0,
+            "end": 20.0,
+            "text": " or you want to make it work without reloading the page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 20.0,
+            "end": 24.0,
+            "text": " You must like this video and write Sigma Batch OP in the comment section below."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 24.0,
+            "end": 27.0,
+            "text": " Let's go to the computer screen. Let's roll the intro."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 30.0,
+            "end": 37.0,
+            "text": " So guys, I have come to my computer screen."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 37.0,
+            "end": 44.0,
+            "text": " I will make video no. 71 and make it so fast that you won't even know when I made index.html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 44.0,
+            "end": 49.0,
+            "text": " So here I will put an exclamation mark and put a template on my boilerplate."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 49.0,
+            "end": 56.0,
+            "text": " And today we are going to talk about some functions that I have enumerated very well in the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 56.0,
+            "end": 60.0,
+            "text": " And you will get to know the benefit of giving notes from this video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 60.0,
+            "end": 63.0,
+            "text": " There are so many functions. There are many functions."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 63.0,
+            "end": 68.0,
+            "text": " Which are used the most in the industry, I have written them here in the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 68.0,
+            "end": 75.0,
+            "text": " Like, let's say I have a div here and there is a container in it whose spelling I have written wrong."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 75.0,
+            "end": 79.0,
+            "text": " No problem. And here I will make a div.box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 79.0,
+            "end": 82.0,
+            "text": " I will make only one this time. Div.box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 82.0,
+            "end": 87.0,
+            "text": " I have written box. And by right-clicking here I will inspect."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 87.0,
+            "end": 92.0,
+            "text": " And what I will do inside the console is that I will write document.queryselector."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 92.0,
+            "end": 97.0,
+            "text": " And you see this, so I will do something like this here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 97.0,
+            "end": 102.0,
+            "text": " So I am writing here document.queryselector. I could have also done getElementsByClassName."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 102.0,
+            "end": 106.0,
+            "text": " But I will write that document.queryselector, select the first box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 106.0,
+            "end": 111.0,
+            "text": " The first box will come here and I can say here .innerHTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 111.0,
+            "end": 114.0,
+            "text": " So by doing this, I will get all the HTML inside it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 114.0,
+            "end": 119.0,
+            "text": " If I do this with the container, then I will get the HTML inside it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 119.0,
+            "end": 121.0,
+            "text": " I will zoom in and show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 121.0,
+            "end": 126.0,
+            "text": " And now you can see here that box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 128.0,
+            "end": 131.0,
+            "text": " If I do it, then I will get the innerHTML of the box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 131.0,
+            "end": 134.0,
+            "text": " Whatever HTML is inside it, it will be found."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 134.0,
+            "end": 136.0,
+            "text": " Then there is an innerText method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 136.0,
+            "end": 141.0,
+            "text": " Which shows the HTML text inside it as text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 141.0,
+            "end": 147.0,
+            "text": " If I do this with the container, then you will see this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 147.0,
+            "end": 151.0,
+            "text": " Because the text inside this container is only this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 151.0,
+            "end": 153.0,
+            "text": " So you will see this text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 153.0,
+            "end": 159.0,
+            "text": " If I put two boxes here, and then I say show its inner text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 159.0,
+            "end": 162.0,
+            "text": " Then you would see the text of both the boxes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 162.0,
+            "end": 165.0,
+            "text": " Sometimes we have to find the text inside an element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 165.0,
+            "end": 167.0,
+            "text": " So we can use this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 167.0,
+            "end": 169.0,
+            "text": " So I did this here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 169.0,
+            "end": 172.0,
+            "text": " Now I will tell you how you can use the other methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 172.0,
+            "end": 174.0,
+            "text": " So innerHTML is done."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 174.0,
+            "end": 177.0,
+            "text": " And I will tell you about outerHTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " So outerHTML is in the property."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 179.0,
+            "end": 182.0,
+            "text": " FullHTML which is innerHTML plus element itself."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 182.0,
+            "end": 184.0,
+            "text": " I will tell you the meaning of this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 184.0,
+            "end": 187.0,
+            "text": " So if I do outerHTML here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 187.0,
+            "end": 191.0,
+            "text": " So you can see what I got."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 191.0,
+            "end": 195.0,
+            "text": " I got the container and its HTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 195.0,
+            "end": 198.0,
+            "text": " What happens in innerHTML is that the HTML inside the container is found."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 198.0,
+            "end": 201.0,
+            "text": " So this is the difference between innerHTML and outerHTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 201.0,
+            "end": 203.0,
+            "text": " Which you just saw."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 203.0,
+            "end": 205.0,
+            "text": " So this was innerHTML and this was outerHTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 205.0,
+            "end": 208.0,
+            "text": " Then we have a tag name or node name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 208.0,
+            "end": 210.0,
+            "text": " Which I will tell you quickly."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 210.0,
+            "end": 212.0,
+            "text": " If I say, tell me its tag name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 212.0,
+            "end": 214.0,
+            "text": " Then someone will tell you that it is div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " Because the container is div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " The element I have selected is a div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 218.0,
+            "end": 221.0,
+            "text": " So sometimes you need to find out in JavaScript."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 221.0,
+            "end": 223.0,
+            "text": " Which element is it?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 223.0,
+            "end": 225.0,
+            "text": " And there is a property called node name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " So if I write something like this here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 227.0,
+            "end": 229.0,
+            "text": " Node name will also come div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 229.0,
+            "end": 231.0,
+            "text": " Now what is the difference between node name and tag name?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 231.0,
+            "end": 233.0,
+            "text": " Tag name is only applicable for elements."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 233.0,
+            "end": 236.0,
+            "text": " And the node name is applicable for any type of node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 236.0,
+            "end": 238.0,
+            "text": " Like comment node, text node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 238.0,
+            "end": 241.0,
+            "text": " So this thing is going to be very clear to you by reading the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 241.0,
+            "end": 243.0,
+            "text": " I showed you the rest of the demo."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 243.0,
+            "end": 245.0,
+            "text": " Then after this there is a text content."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 245.0,
+            "end": 248.0,
+            "text": " Which provides access to the text inside element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 248.0,
+            "end": 250.0,
+            "text": " Only text minus all the tags."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 250.0,
+            "end": 252.0,
+            "text": " You understand?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " So if you do dot text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 254.0,
+            "end": 256.0,
+            "text": " If you do text content here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 256.0,
+            "end": 259.0,
+            "text": " Then you will get the text content inside it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 259.0,
+            "end": 261.0,
+            "text": " So I hope it is clear."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 261.0,
+            "end": 263.0,
+            "text": " How these things work for you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 263.0,
+            "end": 265.0,
+            "text": " Now see here that inside the div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 265.0,
+            "end": 267.0,
+            "text": " You can put an attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 267.0,
+            "end": 269.0,
+            "text": " That hidden name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 269.0,
+            "end": 271.0,
+            "text": " Which I have told you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 271.0,
+            "end": 273.0,
+            "text": " And if you put hidden here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 273.0,
+            "end": 276.0,
+            "text": " And you can do element.hidden is equal to true."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " If I do this with container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " And I say dot hidden."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 280.0,
+            "end": 282.0,
+            "text": " Is it hidden? No, false."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " But I can make it true."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " Sorry, I will use boolean here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " Dot hidden is equal to true."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 288.0,
+            "end": 290.0,
+            "text": " And it is now hidden."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " And what will it do?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " It will put a hidden attribute inside my container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " So by doing this thing, the element is hidden."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 296.0,
+            "end": 298.0,
+            "text": " Now I told you this thing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 298.0,
+            "end": 300.0,
+            "text": " I want to tell you one more thing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 300.0,
+            "end": 302.0,
+            "text": " I want to tell you that I can change"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 302.0,
+            "end": 304.0,
+            "text": " the inner HTML of any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 304.0,
+            "end": 306.0,
+            "text": " So I say"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " Hey I am Harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 308.0,
+            "end": 310.0,
+            "text": " If I do this and reload the page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 310.0,
+            "end": 312.0,
+            "text": " So that the one that is missing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 312.0,
+            "end": 314.0,
+            "text": " Comes back."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 314.0,
+            "end": 316.0,
+            "text": " And I will enter here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " So the content of Hey I am Harry has changed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " So when I say document.query selector"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " Dot box dot inner HTML."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " So what will it do?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 324.0,
+            "end": 326.0,
+            "text": " Document.query selector will select the first element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 326.0,
+            "end": 328.0,
+            "text": " Inside which the class box is"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 328.0,
+            "end": 330.0,
+            "text": " Ok."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 330.0,
+            "end": 332.0,
+            "text": " This thing should be clear to you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 332.0,
+            "end": 334.0,
+            "text": " So I have now"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " inner HTML is equal to Hey I am Harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 336.0,
+            "end": 338.0,
+            "text": " So it has changed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 338.0,
+            "end": 340.0,
+            "text": " It may look a little boring."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 340.0,
+            "end": 342.0,
+            "text": " I am telling you by doing all these methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 342.0,
+            "end": 344.0,
+            "text": " But it is written in notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " Don't worry about remembering."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " Download it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " Go to codewithari.com and download it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " Now here are some methods of attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " Like element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " If I put a dot has attribute in any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " And I want to check."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " Whether this attribute is there or not."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " Then it will tell me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " For example, if I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " What is the box in it?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " Has attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " Is there a style attribute?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " No, there is no style."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " But if I put a style attribute in it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " That is, I say style is equal to."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " Display none."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 378.0,
+            "end": 380.0,
+            "text": " Display flex."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " Because if I do display none, it will hide."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " So here you see I will do this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " Yes, the box that has been selected."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " Has a style attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 388.0,
+            "end": 390.0,
+            "text": " Then along with it, get attribute is there."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 390.0,
+            "end": 392.0,
+            "text": " If you want to get an attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 392.0,
+            "end": 394.0,
+            "text": " Then you will get get attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 394.0,
+            "end": 396.0,
+            "text": " Show me what is the style attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 396.0,
+            "end": 398.0,
+            "text": " So you will get that."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 398.0,
+            "end": 400.0,
+            "text": " This is inside the style."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 400.0,
+            "end": 402.0,
+            "text": " And along with it, set attribute is there."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 402.0,
+            "end": 404.0,
+            "text": " If you want to display inline."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 404.0,
+            "end": 406.0,
+            "text": " Then you will get set attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 406.0,
+            "end": 408.0,
+            "text": " And you will get set attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " What do you do?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 410.0,
+            "end": 412.0,
+            "text": " Display inline."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 412.0,
+            "end": 414.0,
+            "text": " Inline and it will be set."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 414.0,
+            "end": 416.0,
+            "text": " Display inline. Now you see here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " Its style is set to display inline."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " So these are some methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " I will not say that you need to keep it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " But you should know."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 424.0,
+            "end": 426.0,
+            "text": " Then remove attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " And you will get all the attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 428.0,
+            "end": 430.0,
+            "text": " People do not even know that this happens."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 430.0,
+            "end": 432.0,
+            "text": " That we can get all the attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " So knowing this is a big thing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 434.0,
+            "end": 436.0,
+            "text": " For you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 436.0,
+            "end": 438.0,
+            "text": " Because if you know."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 438.0,
+            "end": 440.0,
+            "text": " If you do not know that something can happen."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 440.0,
+            "end": 442.0,
+            "text": " But I have felt it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " And until you feel it, you will not know."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 444.0,
+            "end": 446.0,
+            "text": " Now if you are doing anything."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 446.0,
+            "end": 448.0,
+            "text": " You do not know that you can get all the attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " Of any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " So you will never think about it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 452.0,
+            "end": 454.0,
+            "text": " But whenever you are making a project."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 454.0,
+            "end": 456.0,
+            "text": " Yes, Harry has told you in the video number."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 456.0,
+            "end": 458.0,
+            "text": " Let's take the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 458.0,
+            "end": 460.0,
+            "text": " Let's see how it happens."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 460.0,
+            "end": 462.0,
+            "text": " So this thing is very useful in itself."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " That's why I am telling you one by one."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " Otherwise I would have said that read the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " It is also necessary to do it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 468.0,
+            "end": 470.0,
+            "text": " I can remove any attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 470.0,
+            "end": 472.0,
+            "text": " I will write here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 472.0,
+            "end": 474.0,
+            "text": " And this thing will show you in your VS code."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " Tap."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 476.0,
+            "end": 478.0,
+            "text": " I will say remove the style."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " I will say remove the style."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " And this style is now removed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 482.0,
+            "end": 484.0,
+            "text": " Style is removed from here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 484.0,
+            "end": 486.0,
+            "text": " I will reload and come back."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " Because whatever we write here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " It is temporary."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 490.0,
+            "end": 492.0,
+            "text": " It is only valid until you refresh the page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 492.0,
+            "end": 494.0,
+            "text": " Whatever JavaScript you are writing here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 494.0,
+            "end": 496.0,
+            "text": " Manipulate the page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 496.0,
+            "end": 498.0,
+            "text": " You can change any website."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 498.0,
+            "end": 500.0,
+            "text": " Temporary."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 500.0,
+            "end": 502.0,
+            "text": " You can change it in your browser."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 502.0,
+            "end": 504.0,
+            "text": " And here too you can edit."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 504.0,
+            "end": 506.0,
+            "text": " You can do it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 506.0,
+            "end": 508.0,
+            "text": " You can write here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 508.0,
+            "end": 510.0,
+            "text": " Document.designMode is equal to on."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " And if you have done this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " You can change any page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 514.0,
+            "end": 516.0,
+            "text": " I am any website."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " Any website in the world."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " If I write TechCrunch here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 520.0,
+            "end": 522.0,
+            "text": " And let's say I write JavaScript here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 522.0,
+            "end": 524.0,
+            "text": " And I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 524.0,
+            "end": 526.0,
+            "text": " I want document.designMode on."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 526.0,
+            "end": 528.0,
+            "text": " I have turned on the design mode."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 528.0,
+            "end": 530.0,
+            "text": " I have run this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 530.0,
+            "end": 532.0,
+            "text": " Document.designMode on."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 532.0,
+            "end": 534.0,
+            "text": " Now I can edit anything in this website."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " By pressing backspace."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 536.0,
+            "end": 538.0,
+            "text": " I am not redirecting."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " I can change anything."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 540.0,
+            "end": 542.0,
+            "text": " That's why it is said."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " Do not trust screenshots."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 544.0,
+            "end": 546.0,
+            "text": " Especially if you are a web developer."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " You should know this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 548.0,
+            "end": 550.0,
+            "text": " Some things are very big."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 550.0,
+            "end": 552.0,
+            "text": " And it is important to tell them."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 552.0,
+            "end": 554.0,
+            "text": " So what you can do here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 554.0,
+            "end": 556.0,
+            "text": " Where are my notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 556.0,
+            "end": 558.0,
+            "text": " You can use all these methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 558.0,
+            "end": 560.0,
+            "text": " Then there are data attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 560.0,
+            "end": 562.0,
+            "text": " You can add custom attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 562.0,
+            "end": 564.0,
+            "text": " Let's say I want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 564.0,
+            "end": 566.0,
+            "text": " I can give an attribute in my box."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 566.0,
+            "end": 568.0,
+            "text": " In which I can store."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 568.0,
+            "end": 570.0,
+            "text": " What is this element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 570.0,
+            "end": 572.0,
+            "text": " For some reason I want to store."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 572.0,
+            "end": 574.0,
+            "text": " Who made this element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " It is a very weird attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " I want to do data created by."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " I can write Harry like this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 580.0,
+            "end": 582.0,
+            "text": " I will write data created by."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " I have added a data attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 584.0,
+            "end": 586.0,
+            "text": " I have written data created by."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 586.0,
+            "end": 588.0,
+            "text": " I have written Harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " You can add custom attributes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " Without error."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " You can store information."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 594.0,
+            "end": 596.0,
+            "text": " In any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 596.0,
+            "end": 598.0,
+            "text": " You can do this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 598.0,
+            "end": 600.0,
+            "text": " If you want to access."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " You can say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 602.0,
+            "end": 604.0,
+            "text": " Document.querySelector.box"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 604.0,
+            "end": 606.0,
+            "text": " Document.querySelector.box"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 606.0,
+            "end": 608.0,
+            "text": " And you can say.dataset."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 608.0,
+            "end": 610.0,
+            "text": " And you can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 610.0,
+            "end": 612.0,
+            "text": " It is telling created by Harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 612.0,
+            "end": 614.0,
+            "text": " Why it is telling created by Harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " Because data dash properties."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 616.0,
+            "end": 618.0,
+            "text": " Of any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 618.0,
+            "end": 620.0,
+            "text": " Let's say I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 620.0,
+            "end": 622.0,
+            "text": " Data concept by."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " Is equal to."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " Let's say I write Rohan."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " And let's say I show you again."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " Then created by Harry will come."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 630.0,
+            "end": 632.0,
+            "text": " Concept by Rohan will come."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " This data dash is ignored."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " After data dash."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 636.0,
+            "end": 638.0,
+            "text": " It is ignored."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 638.0,
+            "end": 640.0,
+            "text": " Whenever you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 640.0,
+            "end": 642.0,
+            "text": " In any element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 642.0,
+            "end": 644.0,
+            "text": " I have written all this for you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 644.0,
+            "end": 646.0,
+            "text": " I forget myself."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 646.0,
+            "end": 648.0,
+            "text": " I am telling you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 648.0,
+            "end": 650.0,
+            "text": " I forget."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 650.0,
+            "end": 652.0,
+            "text": " I have put effort."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 652.0,
+            "end": 654.0,
+            "text": " And made it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 654.0,
+            "end": 656.0,
+            "text": " If you are not downloading."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " I am saying."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 658.0,
+            "end": 660.0,
+            "text": " It is a big loss."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 660.0,
+            "end": 662.0,
+            "text": " I have made this free."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " I am saying."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " If you take it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 666.0,
+            "end": 668.0,
+            "text": " It is your benefit."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 668.0,
+            "end": 670.0,
+            "text": " I am telling you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " Let's talk about insertion method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " Whenever you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " Want to create an element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " You can say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 678.0,
+            "end": 680.0,
+            "text": " I put script tag here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 680.0,
+            "end": 682.0,
+            "text": " I will write."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " Let div is equal to."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " Document.create element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " I can create a new element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 688.0,
+            "end": 690.0,
+            "text": " I can say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 690.0,
+            "end": 692.0,
+            "text": " Create a div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 692.0,
+            "end": 694.0,
+            "text": " Set attribute."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 694.0,
+            "end": 696.0,
+            "text": " Put class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 696.0,
+            "end": 698.0,
+            "text": " I can put class like this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 698.0,
+            "end": 700.0,
+            "text": " And create it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 700.0,
+            "end": 702.0,
+            "text": " I have set attribute like this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " Now what can I do."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " I want to insert it in container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " I will write document."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 708.0,
+            "end": 710.0,
+            "text": " Query selector."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 710.0,
+            "end": 712.0,
+            "text": " I will say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " First container with class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 714.0,
+            "end": 716.0,
+            "text": " First element with class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 716.0,
+            "end": 718.0,
+            "text": " Dot container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 718.0,
+            "end": 720.0,
+            "text": " This will be."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 720.0,
+            "end": 722.0,
+            "text": " What I want to do in it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 722.0,
+            "end": 724.0,
+            "text": " I want to insert it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " When I will write insert."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 726.0,
+            "end": 728.0,
+            "text": " I am getting many methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 728.0,
+            "end": 730.0,
+            "text": " I have explained."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " How to insert."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 732.0,
+            "end": 734.0,
+            "text": " I have explained."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 734.0,
+            "end": 736.0,
+            "text": " But."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 736.0,
+            "end": 738.0,
+            "text": " You can do it by doing inner html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 738.0,
+            "end": 740.0,
+            "text": " And document."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 740.0,
+            "end": 742.0,
+            "text": " Body.append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 742.0,
+            "end": 744.0,
+            "text": " I am telling you a very simple method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 744.0,
+            "end": 746.0,
+            "text": " Dot append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 746.0,
+            "end": 748.0,
+            "text": " We have appended div."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 748.0,
+            "end": 750.0,
+            "text": " Now you can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " How your page is looking."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 752.0,
+            "end": 754.0,
+            "text": " I have not put content in it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 754.0,
+            "end": 756.0,
+            "text": " What can I do."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 756.0,
+            "end": 758.0,
+            "text": " Div.inner html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 758.0,
+            "end": 760.0,
+            "text": " Is equal to."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 760.0,
+            "end": 762.0,
+            "text": " I have been inserted."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 762.0,
+            "end": 764.0,
+            "text": " I will put a bold tag."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 764.0,
+            "end": 766.0,
+            "text": " To show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 766.0,
+            "end": 768.0,
+            "text": " That this html is working."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 768.0,
+            "end": 770.0,
+            "text": " I have been inserted by harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 770.0,
+            "end": 772.0,
+            "text": " And here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 772.0,
+            "end": 774.0,
+            "text": " I have been inserted by harry."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 774.0,
+            "end": 776.0,
+            "text": " Dot append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 776.0,
+            "end": 778.0,
+            "text": " When you use append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 778.0,
+            "end": 780.0,
+            "text": " Whenever you do."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 780.0,
+            "end": 782.0,
+            "text": " You will get to see in the end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 782.0,
+            "end": 784.0,
+            "text": " That element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 784.0,
+            "end": 786.0,
+            "text": " In which you have done.append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 786.0,
+            "end": 788.0,
+            "text": " Ok."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 788.0,
+            "end": 790.0,
+            "text": " Great."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 790.0,
+            "end": 792.0,
+            "text": " This is the simplest method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 792.0,
+            "end": 794.0,
+            "text": " You can append in document."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 794.0,
+            "end": 796.0,
+            "text": " Directly."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 796.0,
+            "end": 798.0,
+            "text": " You can append in body."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 798.0,
+            "end": 800.0,
+            "text": " Which I have done here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 800.0,
+            "end": 802.0,
+            "text": " Document.body.append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 802.0,
+            "end": 804.0,
+            "text": " So dynamically."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " You can generate elements."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 806.0,
+            "end": 808.0,
+            "text": " When you have data."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 808.0,
+            "end": 810.0,
+            "text": " You have data."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 810.0,
+            "end": 812.0,
+            "text": " You want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " Without reloading the page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 814.0,
+            "end": 816.0,
+            "text": " You can do this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 816.0,
+            "end": 818.0,
+            "text": " This is very useful."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 818.0,
+            "end": 820.0,
+            "text": " Append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 820.0,
+            "end": 822.0,
+            "text": " Before."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 822.0,
+            "end": 824.0,
+            "text": " After."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 824.0,
+            "end": 826.0,
+            "text": " Replace."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 826.0,
+            "end": 828.0,
+            "text": " This element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 828.0,
+            "end": 830.0,
+            "text": " Will be replaced by this node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 830.0,
+            "end": 832.0,
+            "text": " Try this method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 832.0,
+            "end": 834.0,
+            "text": " I will show you before and after."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 834.0,
+            "end": 836.0,
+            "text": " If I do dot before."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 836.0,
+            "end": 838.0,
+            "text": " If I do dot before."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 838.0,
+            "end": 840.0,
+            "text": " And show you html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 840.0,
+            "end": 842.0,
+            "text": " You can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 842.0,
+            "end": 844.0,
+            "text": " The body."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 844.0,
+            "end": 846.0,
+            "text": " Before the container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 846.0,
+            "end": 848.0,
+            "text": " Dot after."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 848.0,
+            "end": 850.0,
+            "text": " Append."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " In the end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " Prepend."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 854.0,
+            "end": 856.0,
+            "text": " Try this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 856.0,
+            "end": 858.0,
+            "text": " If you have any question."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 858.0,
+            "end": 860.0,
+            "text": " Comment."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 860.0,
+            "end": 862.0,
+            "text": " Do it yourself."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 862.0,
+            "end": 864.0,
+            "text": " You have all the code."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 864.0,
+            "end": 866.0,
+            "text": " Everything is available."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 866.0,
+            "end": 868.0,
+            "text": " Link is in the description."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 868.0,
+            "end": 870.0,
+            "text": " Access."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 870.0,
+            "end": 872.0,
+            "text": " I know it's cold."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 872.0,
+            "end": 874.0,
+            "text": " But do it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 874.0,
+            "end": 876.0,
+            "text": " Whatever is happening."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " Now you can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 878.0,
+            "end": 880.0,
+            "text": " The other methods."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 880.0,
+            "end": 882.0,
+            "text": " Try them."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 882.0,
+            "end": 884.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 884.0,
+            "end": 886.0,
+            "text": " We have talked about node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " You have a node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 888.0,
+            "end": 890.0,
+            "text": " You have made a node."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 890.0,
+            "end": 892.0,
+            "text": " Or you have brought the element from somewhere else."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 892.0,
+            "end": 894.0,
+            "text": " You can insert it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 894.0,
+            "end": 896.0,
+            "text": " Whatever you want to do."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 896.0,
+            "end": 898.0,
+            "text": " But what if you have html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 898.0,
+            "end": 900.0,
+            "text": " Html is a string."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 900.0,
+            "end": 902.0,
+            "text": " And you want to insert."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 902.0,
+            "end": 904.0,
+            "text": " How will you do it?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 904.0,
+            "end": 906.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 906.0,
+            "end": 908.0,
+            "text": " I will show you an example."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 908.0,
+            "end": 910.0,
+            "text": " This I have told you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 910.0,
+            "end": 912.0,
+            "text": " To create and apply dynamically."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 912.0,
+            "end": 914.0,
+            "text": " This is a very good thing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 914.0,
+            "end": 916.0,
+            "text": " But I can say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 916.0,
+            "end": 918.0,
+            "text": " I can say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 918.0,
+            "end": 920.0,
+            "text": " Con.insertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 920.0,
+            "end": 922.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 922.0,
+            "end": 924.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 924.0,
+            "end": 926.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 926.0,
+            "end": 928.0,
+            "text": " And the same thing is also applicable for the element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 928.0,
+            "end": 930.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 932.0,
+            "end": 934.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 934.0,
+            "end": 936.0,
+            "text": " InsertAdjacentHtml."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 936.0,
+            "end": 938.0,
+            "text": " And what I will do."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 938.0,
+            "end": 940.0,
+            "text": " Before I start."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 940.0,
+            "end": 942.0,
+            "text": " Html will be inserted."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 942.0,
+            "end": 944.0,
+            "text": " After I start."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 944.0,
+            "end": 946.0,
+            "text": " Insert."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 946.0,
+            "end": 948.0,
+            "text": " Before I end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 948.0,
+            "end": 950.0,
+            "text": " At the end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 950.0,
+            "end": 952.0,
+            "text": " After I end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 952.0,
+            "end": 954.0,
+            "text": " After element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 954.0,
+            "end": 956.0,
+            "text": " You will try it out."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 956.0,
+            "end": 958.0,
+            "text": " You will understand easily."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 958.0,
+            "end": 960.0,
+            "text": " First is."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 960.0,
+            "end": 962.0,
+            "text": " Argument."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 962.0,
+            "end": 964.0,
+            "text": " And the second is html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 964.0,
+            "end": 966.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 966.0,
+            "end": 968.0,
+            "text": " I have put a double quote."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 968.0,
+            "end": 970.0,
+            "text": " Where do you want to insert?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 970.0,
+            "end": 972.0,
+            "text": " After end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 972.0,
+            "end": 974.0,
+            "text": " I am"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 974.0,
+            "end": 976.0,
+            "text": " inserted."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 976.0,
+            "end": 978.0,
+            "text": " I am"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 978.0,
+            "end": 980.0,
+            "text": " under the water."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 980.0,
+            "end": 982.0,
+            "text": " Please help me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 982.0,
+            "end": 984.0,
+            "text": " Please help me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 984.0,
+            "end": 986.0,
+            "text": " Please help me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 986.0,
+            "end": 988.0,
+            "text": " Too much"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 988.0,
+            "end": 990.0,
+            "text": " raining."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 990.0,
+            "end": 992.0,
+            "text": " I have written."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 992.0,
+            "end": 994.0,
+            "text": " One."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 994.0,
+            "end": 996.0,
+            "text": " I have written a string."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 996.0,
+            "end": 998.0,
+            "text": " I will close the bold tag."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 998.0,
+            "end": 1000.0,
+            "text": " I have closed the bold tag."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1000.0,
+            "end": 1002.0,
+            "text": " I have closed the bold tag."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1002.0,
+            "end": 1004.0,
+            "text": " I have written a random string."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1004.0,
+            "end": 1006.0,
+            "text": " Now let's see where it will be inserted."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1006.0,
+            "end": 1008.0,
+            "text": " If I show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1008.0,
+            "end": 1010.0,
+            "text": " What it did."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1010.0,
+            "end": 1012.0,
+            "text": " It inserted after the container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1012.0,
+            "end": 1014.0,
+            "text": " After end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1014.0,
+            "end": 1016.0,
+            "text": " It will insert after the element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1016.0,
+            "end": 1018.0,
+            "text": " But if I want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1018.0,
+            "end": 1020.0,
+            "text": " After begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1020.0,
+            "end": 1022.0,
+            "text": " Where will it be inserted?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1022.0,
+            "end": 1024.0,
+            "text": " Inside."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1024.0,
+            "end": 1026.0,
+            "text": " After begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1026.0,
+            "end": 1028.0,
+            "text": " After start."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1028.0,
+            "end": 1030.0,
+            "text": " Inside."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1030.0,
+            "end": 1032.0,
+            "text": " After begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1032.0,
+            "end": 1034.0,
+            "text": " If I do it here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1034.0,
+            "end": 1036.0,
+            "text": " If I."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1036.0,
+            "end": 1038.0,
+            "text": " I have to put a double quote again."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1038.0,
+            "end": 1040.0,
+            "text": " If I do it before begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1040.0,
+            "end": 1042.0,
+            "text": " What will happen?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1042.0,
+            "end": 1044.0,
+            "text": " Before begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1044.0,
+            "end": 1046.0,
+            "text": " Before begin."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1046.0,
+            "end": 1048.0,
+            "text": " After end."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1048.0,
+            "end": 1050.0,
+            "text": " It ends."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1050.0,
+            "end": 1052.0,
+            "text": " After the element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1052.0,
+            "end": 1054.0,
+            "text": " Now you can insert html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1054.0,
+            "end": 1056.0,
+            "text": " Text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1056.0,
+            "end": 1058.0,
+            "text": " Insert adjacent element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1058.0,
+            "end": 1060.0,
+            "text": " For html."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1060.0,
+            "end": 1062.0,
+            "text": " Insert adjacent text."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1062.0,
+            "end": 1064.0,
+            "text": " For element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1064.0,
+            "end": 1066.0,
+            "text": " Insert adjacent element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1066.0,
+            "end": 1068.0,
+            "text": " All these functions."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1068.0,
+            "end": 1070.0,
+            "text": " You can see it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1070.0,
+            "end": 1072.0,
+            "text": " You can see it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1072.0,
+            "end": 1074.0,
+            "text": " Then."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1074.0,
+            "end": 1076.0,
+            "text": " Node removal."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1076.0,
+            "end": 1078.0,
+            "text": " How it is done."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1078.0,
+            "end": 1080.0,
+            "text": " You can remove the dot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1080.0,
+            "end": 1082.0,
+            "text": " It will be removed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1082.0,
+            "end": 1084.0,
+            "text": " You can do it for anyone."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1084.0,
+            "end": 1086.0,
+            "text": " If I remove the dot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1086.0,
+            "end": 1088.0,
+            "text": " For the first element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1088.0,
+            "end": 1090.0,
+            "text": " It will be removed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1090.0,
+            "end": 1092.0,
+            "text": " If I run it again."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1092.0,
+            "end": 1094.0,
+            "text": " It will select the first class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1094.0,
+            "end": 1096.0,
+            "text": " As equal to box element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1096.0,
+            "end": 1098.0,
+            "text": " If I remove the dot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1098.0,
+            "end": 1100.0,
+            "text": " It will be removed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1100.0,
+            "end": 1102.0,
+            "text": " Watch the video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1102.0,
+            "end": 1104.0,
+            "text": " After this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1104.0,
+            "end": 1106.0,
+            "text": " I want to talk about class name and class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1106.0,
+            "end": 1108.0,
+            "text": " Because it is very important."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1108.0,
+            "end": 1110.0,
+            "text": " If I have a container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1110.0,
+            "end": 1112.0,
+            "text": " I have given a class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1112.0,
+            "end": 1114.0,
+            "text": " I have given a class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1114.0,
+            "end": 1116.0,
+            "text": " BG green and red."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1116.0,
+            "end": 1118.0,
+            "text": " I am not writing their styles."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1118.0,
+            "end": 1120.0,
+            "text": " If I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1120.0,
+            "end": 1122.0,
+            "text": " I want all classes of container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1122.0,
+            "end": 1124.0,
+            "text": " I will say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1124.0,
+            "end": 1126.0,
+            "text": " The dot container element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1126.0,
+            "end": 1128.0,
+            "text": " I can select it in other ways."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1128.0,
+            "end": 1130.0,
+            "text": " I have chosen the method of query selector."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1130.0,
+            "end": 1132.0,
+            "text": " To select this element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1132.0,
+            "end": 1134.0,
+            "text": " I can also say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1134.0,
+            "end": 1136.0,
+            "text": " Document.getElementsByClassName."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1136.0,
+            "end": 1138.0,
+            "text": " Container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1138.0,
+            "end": 1140.0,
+            "text": " Square bracket."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1140.0,
+            "end": 1142.0,
+            "text": " I can select this element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1142.0,
+            "end": 1144.0,
+            "text": " I have written."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1144.0,
+            "end": 1146.0,
+            "text": " I want to give a class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1146.0,
+            "end": 1148.0,
+            "text": " When I say class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1148.0,
+            "end": 1150.0,
+            "text": " I will get a list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1150.0,
+            "end": 1152.0,
+            "text": " Watch."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1152.0,
+            "end": 1154.0,
+            "text": " These classes are present."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1154.0,
+            "end": 1156.0,
+            "text": " You can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1156.0,
+            "end": 1158.0,
+            "text": " I have got the class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1158.0,
+            "end": 1160.0,
+            "text": " If I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1160.0,
+            "end": 1162.0,
+            "text": " Dot class name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1162.0,
+            "end": 1164.0,
+            "text": " Then it will give me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1164.0,
+            "end": 1166.0,
+            "text": " The value of the class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1166.0,
+            "end": 1168.0,
+            "text": " Inside it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1168.0,
+            "end": 1170.0,
+            "text": " It will give me the value inside it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1170.0,
+            "end": 1172.0,
+            "text": " Container. Red. BG green."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1172.0,
+            "end": 1174.0,
+            "text": " I will get it like this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1174.0,
+            "end": 1176.0,
+            "text": " I hope it is clear."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1176.0,
+            "end": 1178.0,
+            "text": " Class name and class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1178.0,
+            "end": 1180.0,
+            "text": " If you want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1180.0,
+            "end": 1182.0,
+            "text": " You can add dot class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1182.0,
+            "end": 1184.0,
+            "text": " To add in class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1184.0,
+            "end": 1186.0,
+            "text": " And a class will be added."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1186.0,
+            "end": 1188.0,
+            "text": " If you want to remove."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1188.0,
+            "end": 1190.0,
+            "text": " You can remove the dot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1190.0,
+            "end": 1192.0,
+            "text": " It is a very useful thing."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1192.0,
+            "end": 1194.0,
+            "text": " If I say."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1194.0,
+            "end": 1196.0,
+            "text": " I want to add a class in its class list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1196.0,
+            "end": 1198.0,
+            "text": " Then the class will be added."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1198.0,
+            "end": 1200.0,
+            "text": " If I want to remove."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1200.0,
+            "end": 1202.0,
+            "text": " The class name."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1202.0,
+            "end": 1204.0,
+            "text": " I can use the dot function."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1204.0,
+            "end": 1206.0,
+            "text": " If I do this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1206.0,
+            "end": 1208.0,
+            "text": " If I want to remove the red class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1208.0,
+            "end": 1210.0,
+            "text": " I will write."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1210.0,
+            "end": 1212.0,
+            "text": " Dot remove red."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1212.0,
+            "end": 1214.0,
+            "text": " You can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1214.0,
+            "end": 1216.0,
+            "text": " If I want to insert."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1216.0,
+            "end": 1218.0,
+            "text": " I will add the dot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1218.0,
+            "end": 1220.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1220.0,
+            "end": 1222.0,
+            "text": " If I do dot add red."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1222.0,
+            "end": 1224.0,
+            "text": " The red class will be added."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1224.0,
+            "end": 1226.0,
+            "text": " If I do this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1226.0,
+            "end": 1228.0,
+            "text": " It will be added once."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1228.0,
+            "end": 1230.0,
+            "text": " Not multiple times."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1230.0,
+            "end": 1232.0,
+            "text": " Because it is already there."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1232.0,
+            "end": 1234.0,
+            "text": " It is used."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1234.0,
+            "end": 1236.0,
+            "text": " If I have an element."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1236.0,
+            "end": 1238.0,
+            "text": " And I want it to rotate."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1238.0,
+            "end": 1240.0,
+            "text": " Sometimes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1240.0,
+            "end": 1242.0,
+            "text": " I will make a class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1242.0,
+            "end": 1244.0,
+            "text": " I will write the animation."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1244.0,
+            "end": 1246.0,
+            "text": " And I will toggle the class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1246.0,
+            "end": 1248.0,
+            "text": " And with this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1248.0,
+            "end": 1250.0,
+            "text": " There is another method."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1250.0,
+            "end": 1252.0,
+            "text": " Dot last list."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1252.0,
+            "end": 1254.0,
+            "text": " Toggle means."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1254.0,
+            "end": 1256.0,
+            "text": " If it is open, then close it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1256.0,
+            "end": 1258.0,
+            "text": " If I say toggle the light switch."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1258.0,
+            "end": 1260.0,
+            "text": " If it is open, then close it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1260.0,
+            "end": 1262.0,
+            "text": " And if it is closed, then open it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1262.0,
+            "end": 1264.0,
+            "text": " If the class is added, it will be removed."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1264.0,
+            "end": 1266.0,
+            "text": " If removed, it will be added."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1266.0,
+            "end": 1268.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1268.0,
+            "end": 1270.0,
+            "text": " I will add a style."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1270.0,
+            "end": 1272.0,
+            "text": " So that I can clear my point."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1272.0,
+            "end": 1274.0,
+            "text": " The video is getting a little long."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1274.0,
+            "end": 1276.0,
+            "text": " But I have to clear the concept."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1276.0,
+            "end": 1278.0,
+            "text": " I will do color red."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1278.0,
+            "end": 1280.0,
+            "text": " I will do color red."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1280.0,
+            "end": 1282.0,
+            "text": " Now you see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1282.0,
+            "end": 1284.0,
+            "text": " As soon as I toggle."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1284.0,
+            "end": 1286.0,
+            "text": " This red class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1286.0,
+            "end": 1288.0,
+            "text": " Gone from the container."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1288.0,
+            "end": 1290.0,
+            "text": " I will toggle again."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1290.0,
+            "end": 1292.0,
+            "text": " So what can I do like this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1292.0,
+            "end": 1294.0,
+            "text": " You can make it red whenever you want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1294.0,
+            "end": 1296.0,
+            "text": " Or you can add any CSS."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1296.0,
+            "end": 1298.0,
+            "text": " You can remove it whenever you want."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1298.0,
+            "end": 1300.0,
+            "text": " Only by using a line of JavaScript."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1300.0,
+            "end": 1302.0,
+            "text": " So whatever I have to put CSS."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1302.0,
+            "end": 1304.0,
+            "text": " I will collect it in the class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1304.0,
+            "end": 1306.0,
+            "text": " And I will toggle that class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1306.0,
+            "end": 1308.0,
+            "text": " So we will do this in projects."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1308.0,
+            "end": 1310.0,
+            "text": " You can see."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1310.0,
+            "end": 1312.0,
+            "text": " Keep making."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1312.0,
+            "end": 1314.0,
+            "text": " And all this will be used."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1314.0,
+            "end": 1316.0,
+            "text": " I am telling you."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1316.0,
+            "end": 1318.0,
+            "text": " I have included toggle class."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1318.0,
+            "end": 1320.0,
+            "text": " Access the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1320.0,
+            "end": 1322.0,
+            "text": " Many people have not accessed the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1322.0,
+            "end": 1324.0,
+            "text": " I will say so many times."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1324.0,
+            "end": 1326.0,
+            "text": " I have no benefit in this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1326.0,
+            "end": 1328.0,
+            "text": " Download the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1328.0,
+            "end": 1330.0,
+            "text": " And it will help you a lot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1330.0,
+            "end": 1332.0,
+            "text": " Trust me."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1332.0,
+            "end": 1334.0,
+            "text": " So that was about all the functions."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1334.0,
+            "end": 1336.0,
+            "text": " And after reading the notes."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1336.0,
+            "end": 1338.0,
+            "text": " Then you will be more clear."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1338.0,
+            "end": 1340.0,
+            "text": " JavaScript will be in your fist."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1340.0,
+            "end": 1342.0,
+            "text": " If you will access it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1342.0,
+            "end": 1344.0,
+            "text": " Because whenever you forget."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1344.0,
+            "end": 1346.0,
+            "text": " Turn the pages."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1346.0,
+            "end": 1348.0,
+            "text": " And I will say that keep hard copy."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1348.0,
+            "end": 1350.0,
+            "text": " I know that soft copy helps a lot."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1350.0,
+            "end": 1352.0,
+            "text": " Nowadays it is in your phone."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1352.0,
+            "end": 1354.0,
+            "text": " You can open it in iPad."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1354.0,
+            "end": 1356.0,
+            "text": " But there is one more thing about hard copy."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1356.0,
+            "end": 1358.0,
+            "text": " When you are sitting and turning the pages."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1358.0,
+            "end": 1360.0,
+            "text": " And you are making projects."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1360.0,
+            "end": 1362.0,
+            "text": " You will see that this class was in this page number."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1362.0,
+            "end": 1364.0,
+            "text": " You remember which page was in which page."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1364.0,
+            "end": 1366.0,
+            "text": " So I believe in this."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1366.0,
+            "end": 1368.0,
+            "text": " That hard copy is very important."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1368.0,
+            "end": 1370.0,
+            "text": " With that said."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1370.0,
+            "end": 1372.0,
+            "text": " If you have not accessed this playlist."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1372.0,
+            "end": 1374.0,
+            "text": " Then do it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1374.0,
+            "end": 1376.0,
+            "text": " And bookmark it."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1376.0,
+            "end": 1378.0,
+            "text": " If you want to make me happy."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1378.0,
+            "end": 1380.0,
+            "text": " Then go to the first video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1380.0,
+            "end": 1382.0,
+            "text": " And put a review of this course."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1382.0,
+            "end": 1384.0,
+            "text": " That in this course."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1384.0,
+            "end": 1386.0,
+            "text": " Can anyone make a full stack developer."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1386.0,
+            "end": 1388.0,
+            "text": " After making HTML, CSS, JavaScript."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1388.0,
+            "end": 1390.0,
+            "text": " Or not."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1390.0,
+            "end": 1392.0,
+            "text": " You put a review here."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1392.0,
+            "end": 1394.0,
+            "text": " Do you think this course is good?"
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1394.0,
+            "end": 1396.0,
+            "text": " If it is good."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1396.0,
+            "end": 1398.0,
+            "text": " Put a review."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1398.0,
+            "end": 1400.0,
+            "text": " I will be happy."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1400.0,
+            "end": 1402.0,
+            "text": " That's all for this video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1402.0,
+            "end": 1404.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1404.0,
+            "end": 1406.0,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1422.0,
+            "end": 1424.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1424.0,
+            "end": 1426.0,
+            "text": " See you in the next video."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1426.0,
+            "end": 1428.0,
+            "text": " Take care."
+        },
+        {
+            "number": "71",
+            "title": "Inserting and Removing Elements using JavaScript",
+            "start": 1428.0,
+            "end": 1430.0,
+            "text": " Bye."
+        }
+    ],
+    "text": " We have seen a lot of DOM manipulation in JavaScript. In today's video, I will tell you how you can insert elements in JavaScript DOM and how you can remove elements from your DOM. This is very useful when you want to make single page applications or you want to make it work without reloading the page. You must like this video and write Sigma Batch OP in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. I will make video no. 71 and make it so fast that you won't even know when I made index.html. So here I will put an exclamation mark and put a template on my boilerplate. And today we are going to talk about some functions that I have enumerated very well in the notes. And you will get to know the benefit of giving notes from this video. There are so many functions. There are many functions. Which are used the most in the industry, I have written them here in the notes. Like, let's say I have a div here and there is a container in it whose spelling I have written wrong. No problem. And here I will make a div.box. I will make only one this time. Div.box. I have written box. And by right-clicking here I will inspect. And what I will do inside the console is that I will write document.queryselector. And you see this, so I will do something like this here. So I am writing here document.queryselector. I could have also done getElementsByClassName. But I will write that document.queryselector, select the first box. The first box will come here and I can say here .innerHTML. So by doing this, I will get all the HTML inside it. If I do this with the container, then I will get the HTML inside it. I will zoom in and show you. And now you can see here that box. If I do it, then I will get the innerHTML of the box. Whatever HTML is inside it, it will be found. Then there is an innerText method. Which shows the HTML text inside it as text. If I do this with the container, then you will see this. Because the text inside this container is only this. So you will see this text. If I put two boxes here, and then I say show its inner text. Then you would see the text of both the boxes. Sometimes we have to find the text inside an element. So we can use this. So I did this here. Now I will tell you how you can use the other methods. So innerHTML is done. And I will tell you about outerHTML. So outerHTML is in the property. FullHTML which is innerHTML plus element itself. I will tell you the meaning of this. So if I do outerHTML here. So you can see what I got. I got the container and its HTML. What happens in innerHTML is that the HTML inside the container is found. So this is the difference between innerHTML and outerHTML. Which you just saw. So this was innerHTML and this was outerHTML. Then we have a tag name or node name. Which I will tell you quickly. If I say, tell me its tag name. Then someone will tell you that it is div. Because the container is div. The element I have selected is a div. So sometimes you need to find out in JavaScript. Which element is it? And there is a property called node name. So if I write something like this here. Node name will also come div. Now what is the difference between node name and tag name? Tag name is only applicable for elements. And the node name is applicable for any type of node. Like comment node, text node. So this thing is going to be very clear to you by reading the notes. I showed you the rest of the demo. Then after this there is a text content. Which provides access to the text inside element. Only text minus all the tags. You understand? So if you do dot text. If you do text content here. Then you will get the text content inside it. So I hope it is clear. How these things work for you. Now see here that inside the div. You can put an attribute. That hidden name. Which I have told you. And if you put hidden here. And you can do element.hidden is equal to true. If I do this with container. And I say dot hidden. Is it hidden? No, false. But I can make it true. Sorry, I will use boolean here. Dot hidden is equal to true. And it is now hidden. And what will it do? It will put a hidden attribute inside my container. So by doing this thing, the element is hidden. Now I told you this thing. I want to tell you one more thing. I want to tell you that I can change the inner HTML of any element. So I say Hey I am Harry. If I do this and reload the page. So that the one that is missing. Comes back. And I will enter here. So the content of Hey I am Harry has changed. So when I say document.query selector Dot box dot inner HTML. So what will it do? Document.query selector will select the first element. Inside which the class box is Ok. This thing should be clear to you. So I have now inner HTML is equal to Hey I am Harry. So it has changed. It may look a little boring. I am telling you by doing all these methods. But it is written in notes. Don't worry about remembering. Download it. Go to codewithari.com and download it. Now here are some methods of attributes. Like element. If I put a dot has attribute in any element. And I want to check. Whether this attribute is there or not. Then it will tell me. For example, if I say. What is the box in it? Has attribute. Is there a style attribute? No, there is no style. But if I put a style attribute in it. That is, I say style is equal to. Display none. Display flex. Because if I do display none, it will hide. So here you see I will do this. Yes, the box that has been selected. Has a style attribute. Then along with it, get attribute is there. If you want to get an attribute. Then you will get get attribute. Show me what is the style attribute. So you will get that. This is inside the style. And along with it, set attribute is there. If you want to display inline. Then you will get set attribute. And you will get set attribute. What do you do? Display inline. Inline and it will be set. Display inline. Now you see here. Its style is set to display inline. So these are some methods. I will not say that you need to keep it. But you should know. Then remove attribute. And you will get all the attributes. People do not even know that this happens. That we can get all the attributes. So knowing this is a big thing. For you. Because if you know. If you do not know that something can happen. But I have felt it. And until you feel it, you will not know. Now if you are doing anything. You do not know that you can get all the attributes. Of any element. So you will never think about it. But whenever you are making a project. Yes, Harry has told you in the video number. Let's take the notes. Let's see how it happens. So this thing is very useful in itself. That's why I am telling you one by one. Otherwise I would have said that read the notes. It is also necessary to do it. I can remove any attribute. I will write here. And this thing will show you in your VS code. Tap. I will say remove the style. I will say remove the style. And this style is now removed. Style is removed from here. I will reload and come back. Because whatever we write here. It is temporary. It is only valid until you refresh the page. Whatever JavaScript you are writing here. Manipulate the page. You can change any website. Temporary. You can change it in your browser. And here too you can edit. You can do it. You can write here. Document.designMode is equal to on. And if you have done this. You can change any page. I am any website. Any website in the world. If I write TechCrunch here. And let's say I write JavaScript here. And I say. I want document.designMode on. I have turned on the design mode. I have run this. Document.designMode on. Now I can edit anything in this website. By pressing backspace. I am not redirecting. I can change anything. That's why it is said. Do not trust screenshots. Especially if you are a web developer. You should know this. Some things are very big. And it is important to tell them. So what you can do here. Where are my notes. You can use all these methods. Then there are data attributes. You can add custom attributes. Let's say I want. I can give an attribute in my box. In which I can store. What is this element. For some reason I want to store. Who made this element. It is a very weird attribute. I want to do data created by. I can write Harry like this. I will write data created by. I have added a data attribute. I have written data created by. I have written Harry. You can add custom attributes. Without error. You can store information. In any element. You can do this. If you want to access. You can say. Document.querySelector.box Document.querySelector.box And you can say.dataset. And you can see. It is telling created by Harry. Why it is telling created by Harry. Because data dash properties. Of any element. Let's say I say. Data concept by. Is equal to. Let's say I write Rohan. And let's say I show you again. Then created by Harry will come. Concept by Rohan will come. This data dash is ignored. After data dash. It is ignored. Whenever you. In any element. I have written all this for you. I forget myself. I am telling you. I forget. I have put effort. And made it. If you are not downloading. I am saying. It is a big loss. I have made this free. I am saying. If you take it. It is your benefit. I am telling you. Let's talk about insertion method. Whenever you. Want to create an element. You can say. I put script tag here. I will write. Let div is equal to. Document.create element. I can create a new element. I can say. Create a div. Set attribute. Put class. I can put class like this. And create it. I have set attribute like this. Now what can I do. I want to insert it in container. I will write document. Query selector. I will say. First container with class. First element with class. Dot container. This will be. What I want to do in it. I want to insert it. When I will write insert. I am getting many methods. I have explained. How to insert. I have explained. But. You can do it by doing inner html. And document. Body.append. I am telling you a very simple method. Dot append. We have appended div. Now you can see. How your page is looking. I have not put content in it. What can I do. Div.inner html. Is equal to. I have been inserted. I will put a bold tag. To show you. That this html is working. I have been inserted by harry. And here. I have been inserted by harry. Dot append. When you use append. Whenever you do. You will get to see in the end. That element. In which you have done.append. Ok. Great. This is the simplest method. You can append in document. Directly. You can append in body. Which I have done here. Document.body.append. So dynamically. You can generate elements. When you have data. You have data. You want. Without reloading the page. You can do this. This is very useful. Append. Before. After. Replace. This element. Will be replaced by this node. Try this method. I will show you before and after. If I do dot before. If I do dot before. And show you html. You can see. The body. Before the container. Dot after. Append. In the end. Prepend. Try this. If you have any question. Comment. Do it yourself. You have all the code. Everything is available. Link is in the description. Access. I know it's cold. But do it. Whatever is happening. Now you can see. The other methods. Try them. InsertAdjacentHtml. We have talked about node. You have a node. You have made a node. Or you have brought the element from somewhere else. You can insert it. Whatever you want to do. But what if you have html. Html is a string. And you want to insert. How will you do it? InsertAdjacentHtml. I will show you an example. This I have told you. To create and apply dynamically. This is a very good thing. But I can say. I can say. Con.insertAdjacentHtml. InsertAdjacentHtml. InsertAdjacentHtml. InsertAdjacentHtml. And the same thing is also applicable for the element. InsertAdjacentHtml. InsertAdjacentHtml. InsertAdjacentHtml. InsertAdjacentHtml. And what I will do. Before I start. Html will be inserted. After I start. Insert. Before I end. At the end. After I end. After element. You will try it out. You will understand easily. First is. Argument. And the second is html. I will show you. I have put a double quote. Where do you want to insert? After end. I am inserted. I am under the water. Please help me. Please help me. Please help me. Too much raining. I have written. One. I have written a string. I will close the bold tag. I have closed the bold tag. I have closed the bold tag. I have written a random string. Now let's see where it will be inserted. If I show you. What it did. It inserted after the container. After end. It will insert after the element. But if I want. After begin. Where will it be inserted? Inside. After begin. After start. Inside. After begin. If I do it here. If I. I have to put a double quote again. If I do it before begin. What will happen? Before begin. Before begin. After end. It ends. After the element. Now you can insert html. Text. Insert adjacent element. For html. Insert adjacent text. For element. Insert adjacent element. All these functions. You can see it. You can see it. Then. Node removal. How it is done. You can remove the dot. It will be removed. You can do it for anyone. If I remove the dot. For the first element. It will be removed. If I run it again. It will select the first class. As equal to box element. If I remove the dot. It will be removed. Watch the video. After this. I want to talk about class name and class list. Because it is very important. If I have a container. I have given a class. I have given a class. BG green and red. I am not writing their styles. If I say. I want all classes of container. I will say. The dot container element. I can select it in other ways. I have chosen the method of query selector. To select this element. I can also say. Document.getElementsByClassName. Container. Square bracket. I can select this element. I have written. I want to give a class list. When I say class list. I will get a list. Watch. These classes are present. You can see. I have got the class list. If I say. Dot class name. Then it will give me. The value of the class. Inside it. It will give me the value inside it. Container. Red. BG green. I will get it like this. I hope it is clear. Class name and class list. If you want. You can add dot class list. To add in class list. And a class will be added. If you want to remove. You can remove the dot. It is a very useful thing. If I say. I want to add a class in its class list. Then the class will be added. If I want to remove. The class name. I can use the dot function. If I do this. If I want to remove the red class. I will write. Dot remove red. You can see. If I want to insert. I will add the dot. I will show you. If I do dot add red. The red class will be added. If I do this. It will be added once. Not multiple times. Because it is already there. It is used. If I have an element. And I want it to rotate. Sometimes. I will make a class. I will write the animation. And I will toggle the class. And with this. There is another method. Dot last list. Toggle means. If it is open, then close it. If I say toggle the light switch. If it is open, then close it. And if it is closed, then open it. If the class is added, it will be removed. If removed, it will be added. I will show you. I will add a style. So that I can clear my point. The video is getting a little long. But I have to clear the concept. I will do color red. I will do color red. Now you see. As soon as I toggle. This red class. Gone from the container. I will toggle again. So what can I do like this. You can make it red whenever you want. Or you can add any CSS. You can remove it whenever you want. Only by using a line of JavaScript. So whatever I have to put CSS. I will collect it in the class. And I will toggle that class. So we will do this in projects. You can see. Keep making. And all this will be used. I am telling you. I have included toggle class. Access the notes. Many people have not accessed the notes. I will say so many times. I have no benefit in this. Download the notes. And it will help you a lot. Trust me. So that was about all the functions. And after reading the notes. Then you will be more clear. JavaScript will be in your fist. If you will access it. Because whenever you forget. Turn the pages. And I will say that keep hard copy. I know that soft copy helps a lot. Nowadays it is in your phone. You can open it in iPad. But there is one more thing about hard copy. When you are sitting and turning the pages. And you are making projects. You will see that this class was in this page number. You remember which page was in which page. So I believe in this. That hard copy is very important. With that said. If you have not accessed this playlist. Then do it. And bookmark it. If you want to make me happy. Then go to the first video. And put a review of this course. That in this course. Can anyone make a full stack developer. After making HTML, CSS, JavaScript. Or not. You put a review here. Do you think this course is good? If it is good. Put a review. I will be happy. That's all for this video. Thank you so much for watching this video. And I will see you next time. Thank you so much for watching this video. See you in the next video. Take care. Bye."
+}
