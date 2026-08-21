@@ -1,18 +1,45 @@
-# How to use this RAG AI Teaching assistant on your own data
-## Step 1 - Collect your videos
-Move all your video files to the videos folder
+# 🤖 AI Teaching Assistant — RAG
 
-## Step 2 - Convert to mp3
-Convert all the video files to mp3 by ruunning video_to_mp3
+> 🎓 An AI-powered teaching assistant that lets you ask questions about
+> your own collection of educational videos.
 
-## Step 3 - Convert mp3 to json 
-Convert all the mp3 files to json by ruunning mp3_to_json
+---
 
-## Step 4 - Convert the json files to Vectors
-Use the file preprocess_json to convert the json files to a dataframe with Embeddings and save it as a joblib pickle
+## 🚀 How It Works
 
-## Step 5 - Prompt generation and feeding to LLM
+Videos
+   ↓
+🎥 Video → MP3
+   ↓
+🎵 MP3 → JSON
+   ↓
+📝 JSON → Chunks
+   ↓
+🧠 Embeddings
+   ↓
+📦 Joblib Vector Database
+   ↓
+🔎 Retrieve Relevant Content
+   ↓
+🤖 LLM
+   ↓
+💬 AI Answer
 
-Read the joblib file and load it into the memory. Then create a relevant prompt as per the user query and feed it to the LLM
+---
 
+## 🧠 RAG Architecture
 
+```mermaid
+flowchart TD
+    A["🎥 Video Files"] --> B["🎵 Convert to MP3"]
+    B --> C["📝 Speech-to-Text"]
+    C --> D["📄 JSON Files"]
+    D --> E["✂️ Chunking"]
+    E --> F["🧠 Generate Embeddings"]
+    F --> G["📦 Joblib Vector Store"]
+
+    H["👤 User Question"] --> I["🔎 Similarity Search"]
+    G --> I
+    I --> J["📚 Relevant Context"]
+    J --> K["🤖 LLM"]
+    K --> L["💬 AI Teaching Assistant"]
